@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b33">
+  <title>Requerimientos · Préstamos del laboratorio</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="standalone-page">
+  <header class="standalone-header">
+    <a class="brand" href="index.html#dashboard">
+      <span class="brand-mark" aria-hidden="true">PL</span>
+      <span class="brand-copy"><strong>LabControl</strong><small>Gestión de préstamos</small></span>
+    </a>
+    <a class="button button-secondary" href="index.html#dashboard">Volver a la aplicación <span aria-hidden="true">→</span></a>
+  </header>
+  <main class="standalone-main">
+    <article class="surface-card requirements-card">
+      <h1 class="requirements-document-title">Requerimientos del sistema de préstamos</h1>
+      <p>Objetivo: registrar préstamos de material y consultar su devolución.</p>
+      <p>Usuario operativo: encargado del laboratorio. Alumno: beneficiario,
+      sin cuenta de acceso. Alcance: un laboratorio y un encargado.</p>
+
+      <h2>Requerimientos funcionales</h2>
+      <ol>
+        <li>RF01 Iniciar y cerrar sesión del encargado.</li>
+        <li>RF02 Registrar material y responsable con 2 a 60 caracteres, sin espacios externos.</li>
+        <li>RF03 Consultar préstamos y buscar por alumno o material.</li>
+        <li>RF04 Cambiar el estado de pendiente a devuelto y viceversa.</li>
+        <li>RF05 Eliminar únicamente el préstamo confirmado.</li>
+        <li>RF06 Conservar los registros después de reiniciar el servidor.</li>
+        <li>RF07 Guardar la cantidad del material; permitir fecha prevista de devolución y observaciones opcionales.</li>
+        <li>RF08 Conservar en el historial los registros y movimientos de devolución, reactivación y baja.</li>
+        <li>RF09 Exportar a Excel (.xlsx) o CSV los registros que coinciden con los filtros actuales.</li>
+        <li>RF10 Imprimir listas e historiales filtrados, además del comprobante individual de un préstamo.</li>
+      </ol>
+
+      <h2>Requerimientos no funcionales</h2>
+      <ul>
+        <li>RNF01 Usar la interfaz a 360 y 1280 píxeles sin desplazamiento horizontal.</li>
+        <li>RNF02 Rechazar operaciones de datos sin sesión y validar en el servidor.</li>
+        <li>RNF03 Acceder por HTTPS en el dominio asignado y restaurar un respaldo.</li>
+        <li>RNF04 Generar libros Excel editables y reportes de impresión sin dependencias externas en el navegador.</li>
+      </ul>
+
+      <p>Entrevista modelo: ¿quién registra? El encargado. ¿Qué datos necesita?
+      Material, responsable y cantidad; la fecha prevista y las observaciones son opcionales.
+      ¿Qué cambios realiza? Devolución o baja confirmada. ¿Cómo entrega los reportes?
+      Exportación a Excel/CSV e impresión de listas, historial y comprobantes.</p>
+      <p>El equipo debe sustituir esta entrevista modelo por su consulta real.</p>
+      <a href="index.html#dashboard" data-view="dashboard">Volver a la aplicación</a>
+    </article>
+  </main>
+  <footer class="standalone-footer">CBTis 200 · Construye aplicaciones web · Préstamos del laboratorio</footer>
+</body>
+</html>

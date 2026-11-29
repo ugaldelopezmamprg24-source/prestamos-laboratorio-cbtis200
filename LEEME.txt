@@ -1,0 +1,15 @@
+SISTEMA DE PRESTAMOS DE LABORATORIO - CBTIS 200
+
+Contenido
+- Codigo y archivos actuales de la aplicacion, incluidos los cambios de Go Live y arranque del servidor.
+- No se incluyen credenciales ni la base de datos local con registros personales.
+
+Requisitos y primer inicio
+1. Instalar Node.js 22 o superior y Visual Studio Code.
+2. Abrir esta carpeta en VS Code y crear un archivo .env copiando .env.example.
+3. Cambiar CAMBIA_ESTA_CLAVE por una clave propia. No compartas el archivo .env.
+4. Permitir la tarea automatica de VS Code si aparece el aviso de confianza.
+5. Iniciar Live Server con Go Live. La base SQLite se crea en datos al iniciar el servidor.
+
+Tambien se puede iniciar el servidor desde una terminal en esta carpeta con: node servidor.mjs
+La aplicacion utiliza los archivos de public y no requiere npm install.

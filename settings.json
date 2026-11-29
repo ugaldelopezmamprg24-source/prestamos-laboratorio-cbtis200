@@ -1,0 +1,16 @@
+{
+  "editor.tabSize": 2,
+  "editor.formatOnSave": false,
+  "editor.wordWrap": "on",
+  "files.encoding": "utf8",
+  "files.eol": "\n",
+  "files.autoSave": "off",
+  "liveServer.settings.host": "127.0.0.1",
+  "liveServer.settings.root": "/public",
+  "liveServer.settings.file": "index.html",
+  "liveServer.settings.proxy": {
+    "enable": true,
+    "baseUri": "/",
+    "proxyUri": "http://127.0.0.1:3000/"
+  }
+}

@@ -1,0 +1,21 @@
+# ============================================================
+# .gitignore · Préstamos del laboratorio (Actividad 9)
+# Archivos y carpetas que Git NO debe guardar.
+# ============================================================
+#
+
+# Datos reales de la aplicación (la base SQLite vivirá aquí).
+# Contienen información de personas: no se suben al repositorio.
+# La carpeta completa queda fuera de Git.
+datos/
+
+# Claves y configuración secreta.
+# Cada equipo tiene su propio .env.
+.env
+
+# Dependencias que se descargan con npm (si algún día se usan).
+node_modules/
+
+# Archivos del sistema operativo.
+Thumbs.db
+.DS_Store
