@@ -19,7 +19,7 @@ const PUERTO = 3000;
 
 // Carpeta pública: SOLO lo que está aquí se entrega al navegador.
 // import.meta.dirname = carpeta donde está este archivo (prestamos).
-const CARPETA_PUBLICA = path.join(import.meta.dirname, 'public');
+const CARPETA_PUBLICA = path.join(import.meta.dirname, '.');
 
 // Tipos de contenido: le dicen al navegador qué clase de archivo recibe.
 const TIPOS = {
@@ -177,7 +177,7 @@ const servidor = http.createServer(async (peticion, respuesta) => {
 
 // ===== SECCIÓN 5 · INICIO =====
 // listen deja al servidor esperando peticiones en el puerto indicado.
-servidor.listen(PUERTO, '127.0.0.1', () => {
+servidor.listen(PUERTO, '0.0.0.0', () => {
   console.log(`Servidor listo en http://localhost:${PUERTO}`);
   console.log('Para detenerlo presiona Ctrl + C');
 });
